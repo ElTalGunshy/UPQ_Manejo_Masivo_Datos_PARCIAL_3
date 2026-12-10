@@ -1,0 +1,6 @@
+origin,destination,n_vuelos
+SFO,LAX,3232
+LAX,SFO,3198
+LAS,LAX,3016
+LAX,LAS,2964
+JFK,LAX,2720

@@ -1,0 +1,10 @@
+AAPL	max=343.60	min=258.44
+AMZN	max=2184.76	min=1641.12
+GOOGL	max=1606.75	min=1196.45
+JPM	max=149.38	min=110.64
+META	max=229.96	min=170.10
+MSFT	max=182.22	min=136.29
+NVDA	max=281.21	min=213.45
+TSLA	max=456.35	min=348.82
+V	max=206.61	min=154.32
+WMT	max=132.06	min=98.00

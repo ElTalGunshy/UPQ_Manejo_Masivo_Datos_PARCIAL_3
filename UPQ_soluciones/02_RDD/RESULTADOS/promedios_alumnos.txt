@@ -1,0 +1,19 @@
+Alejandro,5.0
+Anabel,5.67
+Andres,4.67
+Angel,6.33
+Carlos,5.33
+Fernando,7.0
+Isabel,7.67
+Jorge,6.67
+Jose Juan,3.67
+Leonardo,3.67
+Maria,3.67
+Nicolas,4.67
+Oscar,5.0
+Pedro,3.5
+Ramon,6.5
+Rocio,5.5
+Rosa,7.67
+Susana,6.67
+Triana,3.33
